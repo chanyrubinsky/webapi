@@ -1,0 +1,6 @@
+@MyJewelry_HostAddress = http://localhost:5177
+
+GET {{MyJewelry_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
