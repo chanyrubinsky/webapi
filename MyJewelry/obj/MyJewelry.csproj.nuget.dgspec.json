@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "Z:\\יד תשפו\\רובינסקי חנה\\core\\MyJewelry\\MyJewelry.csproj": {}
+    "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\MyJewelry.csproj": {}
   },
   "projects": {
-    "Z:\\יד תשפו\\רובינסקי חנה\\core\\MyJewelry\\MyJewelry.csproj": {
+    "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\MyJewelry.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "Z:\\יד תשפו\\רובינסקי חנה\\core\\MyJewelry\\MyJewelry.csproj",
+        "projectUniqueName": "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\MyJewelry.csproj",
         "projectName": "MyJewelry",
-        "projectPath": "Z:\\יד תשפו\\רובינסקי חנה\\core\\MyJewelry\\MyJewelry.csproj",
+        "projectPath": "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\MyJewelry.csproj",
         "packagesPath": "C:\\Users\\huser\\.nuget\\packages\\",
-        "outputPath": "Z:\\יד תשפו\\רובינסקי חנה\\core\\MyJewelry\\obj\\",
+        "outputPath": "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

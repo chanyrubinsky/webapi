@@ -1,14 +1,14 @@
+using System.Threading.Tasks;
+using System.Linq;
 using Microsoft.AspNetCore.Mvc;
 using MyJewelry.Models;
 using System.Security.Cryptography.X509Certificates;
-
-namespace MyJewelry.Services{
-
-public class JewelleryService
+using MyJewelry.interfaces;
+namespace MyJewelry.Services;
+public class JewelleryService : IjewellryService
 {
-   public static List<Jewellery> list;
-
-      static JewelleryService()
+         private List<Jewellery> list;
+      public JewelleryService( )
     {
         list = new List<Jewellery>
         {
@@ -69,4 +69,13 @@ public class JewelleryService
      }
 
 
-}}
+}
+
+ public static class JewelleryServiceExtension
+    {
+        public static void addJewelleryService(this IServiceCollection services)
+        {
+         services.AddSingleton<IjewellryService,JewelleryService>();
+                    
+        }
+    }

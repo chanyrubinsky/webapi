@@ -3,7 +3,7 @@ using System.Linq;
 using Microsoft.AspNetCore.Mvc;
 using MyJewelry.Models;
 using MyJewelry.Services;
-
+using MyJewelry.interfaces;
 namespace MyJewelry.Controllers{
 
 [ApiController]
@@ -11,24 +11,23 @@ namespace MyJewelry.Controllers{
 
 public class JewelleryController : ControllerBase
 {
-    private JewelleryService service;
-
-    public JewelleryController()
+   IjewellryService JewelleryService;
+    public JewelleryController(IjewellryService JewelleryService)
     {
-        service = new JewelleryService();
+        this.JewelleryService = JewelleryService;
     }
 
     
     [HttpGet()]
     public ActionResult<IEnumerable<Jewellery>> Get()
     {
-        return service.Get();
+        return JewelleryService.Get();
     }
 
      [HttpGet("{id}")]
     public ActionResult<Jewellery> Get(int id)
     {
-        var jewellery = service.Get(id);
+        var jewellery = JewelleryService.Get(id);
         if (jewellery == null)
             return NotFound();
         return jewellery;
@@ -37,19 +36,19 @@ public class JewelleryController : ControllerBase
     [HttpPost]
     public ActionResult Create(Jewellery newJewllery)
     {
-        var postJewellery = service.Create(newJewllery);
+        var postJewellery = JewelleryService.Create(newJewllery);
         return CreatedAtAction(nameof(Create), new { id = postJewellery.Id });
     }
 
      [HttpPut("{id}")]
     public ActionResult Update(int id, Jewellery newJewllery)
     {
-        var jewellery = service.find(id);
+        var jewellery = JewelleryService.find(id);
         if (jewellery == null)
             return NotFound();
         if (jewellery.Id != newJewllery.Id)
             return BadRequest();
-            service.Update(id,newJewllery);
+            JewelleryService.Update(id,newJewllery);
 
         return NoContent();
     }
@@ -58,7 +57,7 @@ public class JewelleryController : ControllerBase
     [HttpDelete("{id}")]
     public ActionResult Delete(int id)
     {
-        service.Delete(id);
+        JewelleryService.Delete(id);
         return NoContent();
     }
 
