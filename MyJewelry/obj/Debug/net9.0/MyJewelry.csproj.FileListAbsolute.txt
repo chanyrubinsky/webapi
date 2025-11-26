@@ -97,7 +97,6 @@ Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\MyJewelry.MvcApplicationPartsAssemblyInfo.cache
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\MyJewelry.sourcelink.json
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\scopedcss\bundle\MyJewelry.styles.css
-Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\compressed\vu0je0czlc-zoxlk5se5i.gz
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets.build.json
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets.development.json
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets.build.endpoints.json
@@ -114,4 +113,5 @@ Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MyJewelry.props
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MyJewelry.props
 Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\staticwebassets.pack.json
-Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\compressed\3q8uz5ijwc-0q1y7yedor.gz
+Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\compressed\3q8uz5ijwc-68hgz8n43r.gz
+Z:\יד תשפו\רובינסקי חנה\dotnet\webapi\MyJewelry\obj\Debug\net9.0\compressed\vu0je0czlc-893elxu447.gz
