@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FYCcp8+lJ5k=",
+  "dgSpecHash": "zXTnB5/5Eu4=",
   "success": true,
-  "projectFilePath": "Z:\\יד תשפו\\רובינסקי חנה\\core\\webapi\\MyJewelry\\MyJewelry.csproj",
+  "projectFilePath": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\MyJewelry.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\huser\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
     "C:\\Users\\huser\\.nuget\\packages\\microsoft.extensions.apidescription.server\\3.0.0\\microsoft.extensions.apidescription.server.3.0.0.nupkg.sha512",

@@ -22,6 +22,10 @@ if (app.Environment.IsDevelopment())
     });
 }
 
+ /*js*/
+            app.UseDefaultFiles();
+            app.UseStaticFiles();
+            /*js (remove "launchUrl" from Properties\launchSettings.json*/
 
 app.UseHttpsRedirection();
 

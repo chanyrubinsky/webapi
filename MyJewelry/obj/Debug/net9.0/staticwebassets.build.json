@@ -1,1 +1,1042 @@
-{"Version":1,"Hash":"dJ0D5bmceCpbzh4/GkAtKR97p0ac446NbeWZXg7983M=","Source":"MyJewelry","BasePath":"_content/MyJewelry","Mode":"Default","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
+{
+  "Version": 1,
+  "Hash": "+lx707MkIjPWb3SNXSPI5kYCt79Jb7fuaa0js9Sdeck=",
+  "Source": "MyJewelry",
+  "BasePath": "_content/MyJewelry",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "MyJewelry\\wwwroot",
+      "Source": "MyJewelry",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\",
+      "BasePath": "_content/MyJewelry",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\2jwgg99yri-smef44j4um.gz",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "index#[.{fingerprint=smef44j4um}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "5lrbz8gw35",
+      "Integrity": "aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\3q8uz5ijwc-0q1y7yedor.gz",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "app#[.{fingerprint=0q1y7yedor}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "d86udtv8iv",
+      "Integrity": "89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\vu0je0czlc-zoxlk5se5i.gz",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "style#[.{fingerprint=zoxlk5se5i}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "6iwh808co5",
+      "Integrity": "MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0q1y7yedor",
+      "Integrity": "yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "smef44j4um",
+      "Integrity": "1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css",
+      "SourceId": "MyJewelry",
+      "SourceType": "Discovered",
+      "ContentRoot": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\",
+      "BasePath": "_content/MyJewelry",
+      "RelativePath": "style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zoxlk5se5i",
+      "Integrity": "06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "app.0q1y7yedor.js",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\3q8uz5ijwc-0q1y7yedor.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000891265597"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1121"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0q1y7yedor"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g="
+        }
+      ]
+    },
+    {
+      "Route": "app.0q1y7yedor.js",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0q1y7yedor"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g="
+        }
+      ]
+    },
+    {
+      "Route": "app.0q1y7yedor.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\3q8uz5ijwc-0q1y7yedor.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1121"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0q1y7yedor"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0="
+        }
+      ]
+    },
+    {
+      "Route": "app.js",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\3q8uz5ijwc-0q1y7yedor.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000891265597"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1121"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g="
+        }
+      ]
+    },
+    {
+      "Route": "app.js",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4222"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yHOq8qRvu0GRkzkZ4WXw9Hzn+VbM3GsuWayKqDTdR7g="
+        }
+      ]
+    },
+    {
+      "Route": "app.js.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\3q8uz5ijwc-0q1y7yedor.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1121"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:20:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-89OljoZV7Y/g127GWY7/uN77ON2dTNWj+lFqFkG0gU0="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\2jwgg99yri-smef44j4um.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001838235294"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\2jwgg99yri-smef44j4um.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk="
+        }
+      ]
+    },
+    {
+      "Route": "index.smef44j4um.html",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\2jwgg99yri-smef44j4um.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001838235294"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "smef44j4um"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs="
+        }
+      ]
+    },
+    {
+      "Route": "index.smef44j4um.html",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1350"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "smef44j4um"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1Dv5kETuwPFfpmktNGnRjMNbSt6w/Iw7FKUsnm1yYjs="
+        }
+      ]
+    },
+    {
+      "Route": "index.smef44j4um.html.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\2jwgg99yri-smef44j4um.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "543"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 18:01:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "smef44j4um"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aYPesvkE7zpwsQszh+WOX9LtXRGFySFHozCfjLY+0Vk="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\vu0je0czlc-zoxlk5se5i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004651162791"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "style.css",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "style.css.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\vu0je0czlc-zoxlk5se5i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="
+        }
+      ]
+    },
+    {
+      "Route": "style.zoxlk5se5i.css",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\vu0je0czlc-zoxlk5se5i.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.004651162791"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "style.zoxlk5se5i.css",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-06WPOIW5/mIO+16lWWyaJd8OL4taYJX8l7d24pTFPC4="
+        }
+      ]
+    },
+    {
+      "Route": "style.zoxlk5se5i.css.gz",
+      "AssetFile": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\obj\\Debug\\net9.0\\compressed\\vu0je0czlc-zoxlk5se5i.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "214"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 17:19:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zoxlk5se5i"
+        },
+        {
+          "Name": "label",
+          "Value": "style.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MrkGjfJbtiTQKCqzljej72Njbw6vWKiTb/Xs3LUMWco="
+        }
+      ]
+    }
+  ]
+}
