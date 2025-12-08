@@ -1,16 +1,28 @@
 {
   "Files": [
     {
-      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\app.js",
-      "PackagePath": "staticwebassets\\app.js"
+      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\Jewellry\\Jewellery.css",
+      "PackagePath": "staticwebassets\\Jewellry\\Jewellery.css"
+    },
+    {
+      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\Jewellry\\Jewellery.js",
+      "PackagePath": "staticwebassets\\Jewellry\\Jewellery.js"
+    },
+    {
+      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\Users.html",
+      "PackagePath": "staticwebassets\\Users.html"
+    },
+    {
+      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\Users\\Users.css",
+      "PackagePath": "staticwebassets\\Users\\Users.css"
+    },
+    {
+      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\Users\\Users.js",
+      "PackagePath": "staticwebassets\\Users\\Users.js"
     },
     {
       "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\index.html",
       "PackagePath": "staticwebassets\\index.html"
-    },
-    {
-      "Id": "Z:\\יד תשפו\\רובינסקי חנה\\dotnet\\webapi\\MyJewelry\\wwwroot\\style.css",
-      "PackagePath": "staticwebassets\\style.css"
     },
     {
       "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.MyJewelry.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",

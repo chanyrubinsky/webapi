@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>hello Users</title>
+    <link rel="stylesheet" href="Users/Users.css" />
+</head>
+
+<body>
+    <h1>hello Users</h1>
+    <h3>Add</h3>
+    <form action="javascript:void(0);" method="POST" onsubmit="addItem()">
+        <input type="text" id="add-name" placeholder="new User">
+        <input type="submit" value="Add">
+    </form>
+
+    <div id="editForm">
+        <h3>Edit</h3>
+        <form action="javascript:void(0);" onsubmit="updateItem()">
+            <input type="text" id="edit-id">
+            <input type="text" id="edit-Name">
+            <input type="text" id="edit-Age">
+            <select id="edit-gender">
+                <option value="male">male</option>
+                <option value="female">female</option>
+
+            </select>
+            <a onclick="closeInput()" aria-label="Close">&#10006;</a>
+        </form>
+    </div>
+
+    <p id="counter"></p>
+
+    <table>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th></th>
+
+        </tr>
+        <tbody id="User"></tbody>
+    </table>
+    <a href="./index.html">go to index</a>
+
+
+    <script src="Users/Users.js" asp-append-version="true"></script>
+    <script type="text/javascript">
+        getItems();
+    </script>
+</body>
+
+</html>
